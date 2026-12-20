@@ -15,8 +15,12 @@ changes its website.
 Tested with one printer: a UPS-branded Eltron/Zebra LP2844 ("UPS Thermal 2844")
 on Arch Linux with CUPS 2.4, printing a real UPS.com label.
 
-Only EPL2 labels are supported. Printers that need ZPL or another language would
-need changes to `LABEL_TYPE` and `decode_label()`.
+Only EPL2 labels are supported.
+
+**Have a ZPL printer?** Use [Dazzle](https://github.com/StirlingMarketingGroup/dazzle)
+instead. It answers UPS.com in the same way, has Linux downloads, and came first.
+As of version 1.2.2 it always asks UPS for ZPL labels, so it does not suit
+EPL2-only printers such as the LP2844, which is why this project exists.
 
 ## Requirements
 

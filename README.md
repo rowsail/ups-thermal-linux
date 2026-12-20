@@ -42,6 +42,8 @@ sent to the printer unchanged, so they are not affected.
 
 ## 2. Install the bridge
 
+    git clone https://github.com/rowsail/ups-thermal-linux
+    cd ups-thermal-linux
     install -Dm755 ups_bridge.py ~/.local/bin/ups_bridge.py
     install -Dm644 ups-bridge.service ~/.config/systemd/user/ups-bridge.service
     systemctl --user daemon-reload

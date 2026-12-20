@@ -1,0 +1,13 @@
+[Unit]
+Description=UPS.com thermal label bridge
+
+[Service]
+# CUPS queue to print to:
+Environment=UPS_BRIDGE_QUEUE=Eltron-2844
+ExecStart=/usr/bin/python3 -u %h/.local/bin/ups_bridge.py
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target
